@@ -1,0 +1,32 @@
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Execution logs
+*.log
+Logs/
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
+
+# SQL Server backup files
+*.bak
+*.mdf
+*.ldf
+
+# Power BI temporary files
+*.pbix.tmp
+*.pbit.tmp
