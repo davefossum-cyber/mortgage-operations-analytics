@@ -1,0 +1,3 @@
+Model,AUC,TestApplications
+Full Logistic Regression,0.692723775273381,1753
+LTV-Only Logistic Regression,0.6938894348380621,1753

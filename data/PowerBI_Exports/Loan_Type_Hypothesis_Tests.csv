@@ -1,0 +1,4 @@
+LoanType,TestMethod,PValue,AdjustedPValue,SignificanceLevel,StatisticallySignificant
+Conventional,One-sided Fisher's Exact Test,0.32215884417319596,0.9664765325195879,0.05,False
+FHA,One-sided Fisher's Exact Test,0.08321468961455271,0.24964406884365814,0.05,False
+VA,One-sided Fisher's Exact Test,0.17787871551485693,0.5336361465445708,0.05,False

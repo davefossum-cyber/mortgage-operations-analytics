@@ -1,0 +1,41 @@
+{
+    "name": "Mortgage Operations - Executive Analytics",
+    "dataColors": [
+        "#2563A6",
+        "#008C95",
+        "#64748B",
+        "#D97706",
+        "#142D4E",
+        "#7C8DA5",
+        "#218739",
+        "#C43D3D"
+    ],
+    "background": "#FFFFFF",
+    "foreground": "#243447",
+    "tableAccent": "#2563A6",
+    "good": "#218739",
+    "neutral": "#D97706",
+    "bad": "#C43D3D",
+    "textClasses": {
+        "callout": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 32,
+            "color": "#142D4E"
+        },
+        "title": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 14,
+            "color": "#142D4E"
+        },
+        "header": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 12,
+            "color": "#243447"
+        },
+        "label": {
+            "fontFace": "Segoe UI",
+            "fontSize": 11,
+            "color": "#243447"
+        }
+    }
+}

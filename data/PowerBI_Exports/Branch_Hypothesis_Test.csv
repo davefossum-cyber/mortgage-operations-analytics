@@ -1,0 +1,2 @@
+Comparison,TestMethod,ZStatistic,PValue,SignificanceLevel,StatisticallySignificant
+Branch 2 vs Other Branches,One-sided Two-Proportion Z-Test,1.8089867888311923,0.03522652791094843,0.05,True

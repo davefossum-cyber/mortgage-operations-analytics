@@ -1,0 +1,2 @@
+Threshold,TestApplications,TrueNegative,FalsePositive,FalseNegative,TruePositive,Accuracy,Precision,Recall,Specificity,Model
+0.25,1753,828,587,81,257,0.618938961779806,0.30450236966824645,0.7603550295857988,0.5851590106007067,LTV-Only Logistic Regression
